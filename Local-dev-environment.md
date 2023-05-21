@@ -51,11 +51,11 @@ Other text editor options include but are not limited to:
 
 ||Visual studio code|Atom|Codepen|Brackets|
 |---|---|---|---|---|
-|Extensions|yes|yes|||
+|Extensions|yes|yes|no|yes|
 |Usability|Great|Good|Good|Good|
 |Popularity|Very popular|pretty popular|relatively popular|well known|
-|Installation|Easy|Easy|n.v.t|easy|
-|Customizable|Yes|||||
+|Installation|Easy|Easy|N/A|easy|
+|Customizable|Yes|yes|no|yes|
 
 ## sources:
 * https://code.visualstudio.com/
