@@ -47,6 +47,8 @@ Other text editor options include but are not limited to:
 
 ![image](https://github.com/Quinesha/project_tech/assets/113134070/435990c8-1f5f-4134-9fe8-6c039b101a3c)
 
+# How do different text editors compare to each other?
+
 ||Visual studio code|Atom|Codepen|Brackets|
 |---|---|---|---|---|
 |Extensions|yes|yes|||
