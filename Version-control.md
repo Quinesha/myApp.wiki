@@ -10,7 +10,7 @@ Version control systems are often used to manage changes in code, websites, soft
 
 # Git/GitHub
 
-![image](https://github.com/Quinesha/myApp/assets/113134070/76f89cea-72d6-44c7-81fd-8c5ff65704b3)
+![image](https://github.com/Quinesha/myApp/assets/113134070/444d74ed-0bb7-4080-bb9c-8b7f8b4f3ef3)
 
 The version control system I will be using for this project is Git. [Git](https://git-scm.com/) has the advantage of a thriving community around it. It's easy to find solutions to any issues you encounter while using it. Additionally, it is a well-maintained open-source tool that works well for both large and small projects. GitHub, the platform built around Git, makes it even more user-friendly compared to a command-line interface on its own. The learning curve of Git is faster and easier thanks to its relatively simple yet effective GUI. It is also difficult to make fatal mistakes in Git because it clearly indicates conflicts in your code and provides clear warnings if you attempt an action that may cause problems. Git is simply a good choice for a beginner developer.
 
@@ -34,3 +34,4 @@ Git utilizes command-line commands. The commands I have encountered so far are a
 [Version control](https://en.wikipedia.org/wiki/Version_control)
 * [Git](https://git-scm.com/)
 [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
+* https://www.google.com/url?sa=i&url=http%3A%2F%2Fmakeseleniumeasy.com%2Fgit-tutorials-end-to-end%2Fgit-tutorial-e2e-basics-to-advanced%2F&psig=AOvVaw2KlTOUZZ1gHS9htAeU5E-8&ust=1684798103251000&source=images&cd=vfe&ved=0CBMQ3YkBahcKEwjwusyUyIf_AhUAAAAAHQAAAAAQCQ
