@@ -55,7 +55,7 @@ Other text editor options include but are not limited to:
 |Installation|Easy|Easy|n.v.t|easy|
 |Customizable|Yes|||||
 
-##sources:
+## sources:
 * https://code.visualstudio.com/
 * https://www.ego-cms.com/post/10-best-text-editors-for-web-developers
 * https://chat.openai.com/
