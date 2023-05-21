@@ -25,7 +25,7 @@ Some well-known linters include ESLint for JavaScript, Pylint for Python, RuboCo
 | Releasedate | 2013  | 2011  | 2022  | 2012  |2006|
 |  Installation | easy |  easy |  average | easy  |Complicated|
 |Usability|easy|easy|average|N/A|relatively complicated|
-|Populaiteit|popular|relatively popular|relatively popular|not popular anymore|not so popular|
+|Popularity|popular|relatively popular|relatively popular|not popular anymore|not so popular|
 |Up-to-date|yes|yes|yes|deprecated|yes|
 
 # Which linter am I using?
