@@ -11,7 +11,7 @@ Configuration
 * [Version control](https://github.com/Quinesha/myApp/wiki/Version-control)
 * [Local dev environment](https://github.com/Quinesha/myApp/wiki/Local-dev-environment)
 * [Linters and standards](https://github.com/Quinesha/myApp/wiki/Linters-and-standards)
-* [Building tools]()
+* [Building tools](https://github.com/Quinesha/myApp/wiki/Building-tools)
 
 Server-side
 * [Templating Engines](https://github.com/Quinesha/myApp/wiki/Templating-engines)
