@@ -6,7 +6,6 @@ Source: https://www.smartsheet.com/software-version-control
 Version control systems are often used to manage changes in code, websites, software, etc. This is particularly important for projects where multiple people are working on the same code to avoid overwriting each other's work or duplicating efforts. It solves many problems in the long term and makes collaboration much easier. Examples of version control systems include (of course) Git, CVS, Mercurial, and Bazaar.
 
 ![image](https://github.com/Quinesha/project_tech/assets/113134070/aff489e2-f348-4149-b852-c286b8016ba9)
-<br>Source: https://www.filecloud.com/blog/2015/02/top-5-open-source-version-control-tools-for-system-admins/#.ZFy-T3ZBy5c
 
 # Git/GitHub
 
@@ -35,3 +34,4 @@ Git utilizes command-line commands. The commands I have encountered so far are a
 * [Git](https://git-scm.com/)
 [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
 * http://makeseleniumeasy.com/git-tutorials-end-to-end/git-tutorial-e2e-basics-to-advanced/
+* image source: https://www.filecloud.com/blog/2015/02/top-5-open-source-version-control-tools-for-system-admins/#.ZFy-T3ZBy5c
