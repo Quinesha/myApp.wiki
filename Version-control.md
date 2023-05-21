@@ -34,4 +34,4 @@ Git utilizes command-line commands. The commands I have encountered so far are a
 [Version control](https://en.wikipedia.org/wiki/Version_control)
 * [Git](https://git-scm.com/)
 [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
-* https://www.google.com/url?sa=i&url=http%3A%2F%2Fmakeseleniumeasy.com%2Fgit-tutorials-end-to-end%2Fgit-tutorial-e2e-basics-to-advanced%2F&psig=AOvVaw2KlTOUZZ1gHS9htAeU5E-8&ust=1684798103251000&source=images&cd=vfe&ved=0CBMQ3YkBahcKEwjwusyUyIf_AhUAAAAAHQAAAAAQCQ
+* http://makeseleniumeasy.com/git-tutorials-end-to-end/git-tutorial-e2e-basics-to-advanced/
