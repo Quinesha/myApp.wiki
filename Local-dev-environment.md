@@ -21,6 +21,7 @@ A local development environment is a setup of tools, software and other configur
 By setting up a local development environment, you can work more efficiently on your projects, experiment with code, debug issues, and test functionality. It provides a controlled environment where you can iterate and refine your code.
 
 # Which text editor am I using?
+![image](https://github.com/Quinesha/project_tech/assets/113134070/435990c8-1f5f-4134-9fe8-6c039b101a3c)
 
 ## Visual studio code
 I'm  using Visual studio code. I tried Atom but I picked up visual studio code when I started CMD and ever since then I haven't looked back. Some benefits of visual studio code include:
@@ -44,8 +45,6 @@ Other text editor options include but are not limited to:
 * Brackets
 * CodePen
 * Etc.
-
-![image](https://github.com/Quinesha/project_tech/assets/113134070/435990c8-1f5f-4134-9fe8-6c039b101a3c)
 
 # How do different text editors compare to each other?
 
