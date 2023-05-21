@@ -17,6 +17,8 @@ These are some key aspects and benefits of using a linter:
 
 Some well-known linters include ESLint for JavaScript, Pylint for Python, RuboCop for Ruby, and Stylelint for CSS. These linters, along with many others, help developers write cleaner, more maintainable code by catching errors, enforcing coding standards, and promoting consistent coding practices.
 
+
+# How do different linters compare to each other? 
 | | ESlint | CSSLint  |  JSLint | TSLint  | SonarQube |
 |---|---|---|---|---|---|
 | Customizable  | yes | no  | no  |  no |yes|
@@ -41,6 +43,46 @@ For my linter I will be using ESLint. Some of the benefits of ESLint incude:
 *  **Community and Ecosystem**: ESLint has a large and active community that continuously maintains and updates the tool. It has a rich ecosystem of plugins and extensions, providing additional rules and integrations for specific frameworks, libraries, or coding practices. The community support and extensive documentation make it easier to adopt and utilize ESLint effectively.
 
 By leveraging ESLint, I can improve my code quality, prevent errors, ensure consistent coding practices, and enhance collaboration within development teams. It promotes better code hygiene, and contributes to the overall efficiency and maintainability of my project.
+
+# How am I using ESLint?
+
+I mainly use ESLint to improve my code quality en ensure it stays consistent. For instance I have a habit of mixing using semicolons and not using semicolons. Wth ESLint I can make sure I stick to one. My current settings for ESLint are as follows:
+
+{
+    "env": {
+        "browser": true,
+        "es2021": true,
+        "node": true,   
+        "es6": true
+    },
+    "extends": "eslint:recommended",
+    "overrides": [
+    ],
+    "parserOptions": {
+        "ecmaVersion": "latest",
+        "sourceType": "module"
+    },
+    "rules": {
+        "indent": [
+            "error",
+            "tab"
+        ],
+        "linebreak-style": [
+            "error",
+            "windows"
+        ],
+        "quotes": [
+            "error",
+            "double"
+        ],
+        "semi": [
+            "error",
+            "never"
+        ]
+    }
+}
+
+As you can see I've set multiple rules including double quotes, tabs, no semicolons etc. Because of this I've noticed that my code is much more consistent.
 
 ## Sources
 * https://eslint.org/blog/2022/08/new-config-system-part-1/
