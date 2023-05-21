@@ -20,7 +20,7 @@ Building tools come in many different variations the specific tools you can choo
 
 To be completely honest, I'm not familiar with most of these building tools, but I might look into them more in the foreseeable future when I might need them for my projects.
 
-# Which building tool did I use for my project?
+# Which building tools did I use for my project?
 
 ## npm (Node Package Manager): 
 npm is the default package manager for Node.js and JavaScript. It allows you to install, manage, and update dependencies for your project. You can use npm to install various libraries, frameworks, and tools required for my project.
