@@ -17,8 +17,8 @@ Another advantage of Handlebars is its built-in support for helpers. Helpers are
 Overall, Handlebars' simplicity, strong community support, template reusability, and helper system make it a more fitting choice for me over EJS.
 
 # Sources
-https://stackshare.io/stackups/ejs-vs-handlebars
-https://chat.openai.com/
-https://handlebarsjs.com/guide/#what-is-handlebars
-https://ejs.co/#about
+* https://stackshare.io/stackups/ejs-vs-handlebars
+* https://chat.openai.com/
+* https://handlebarsjs.com/guide/#what-is-handlebars
+* https://ejs.co/#about
 
