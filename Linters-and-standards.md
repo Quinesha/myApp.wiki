@@ -48,6 +48,7 @@ By leveraging ESLint, I can improve my code quality, prevent errors, ensure cons
 
 I mainly use ESLint to improve my code quality and ensure it stays consistent. For instance I have a habit of mixing using semicolons and not using semicolons. Wth ESLint I can make sure I stick to one. My current settings for ESLint are as follows:
 
+``` 
 {
     "env": {
         "browser": true,
@@ -81,6 +82,7 @@ I mainly use ESLint to improve my code quality and ensure it stays consistent. F
         ]
     }
 }
+```
 
 As you can see I've set multiple rules including double quotes, tabs, no semicolons etc. Because of this I've noticed that my code is much more consistent.
 
