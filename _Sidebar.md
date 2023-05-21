@@ -15,13 +15,13 @@ Configuration
 
 Server-side
 * [Templating Engines](https://github.com/Quinesha/myApp/wiki/Templating-engines)
-* [Application structure]()
-* [Database structure]()
+* [Application structure](https://github.com/Quinesha/myApp/wiki/Application-structure)
+* [Database structure](https://github.com/Quinesha/myApp/wiki/Database-structure)
 
 Client-side
-* [Progressive enhancement]()
-* [API's research]()
-* [Client-side component]()
+* [Progressive enhancement](https://github.com/Quinesha/myApp/wiki/Progressive-enhancement)
+* [API research](https://github.com/Quinesha/myApp/wiki/API-research)
+* [Client-side component](https://github.com/Quinesha/myApp/wiki/Client--side-component)
 
 Meta
 * [Feedback]()
