@@ -47,7 +47,7 @@ Express-Session is a middleware that enables session management in Express.js ap
 ESLint is a linter tool that helps enforce coding style and catch potential errors in your code. It provides configurable rules and can be integrated into development workflow to ensure code quality and consistency.
 
 ## Sources
-* https://stackdiary.com/build-tools-for-web-development/#:~:text=There%20are%20three%20main%20categories,load%20times%20and%20improving%20performance.
+* https://stackdiary.com/build-tools-for-web-development/#:~:text=There%20are%20three%20main%20categories,load%20times%20and%20improving%20performance
 * https://chat.openai.com/
 * https://docs.npmjs.com/about-npm
 * https://webpack.js.org/concepts/
