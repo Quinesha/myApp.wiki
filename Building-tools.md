@@ -1,4 +1,5 @@
 # What is a building tool?
+![image](https://github.com/Quinesha/myApp/assets/113134070/e6e275f8-fc98-4efe-9dfd-05e212d1491e)
 
 A building tool is a type of software or utility that helps developers with streamlining aspects of software development. These tools typically enhance productivity by providing shortcuts, manage dependencies or simplify testing and building of applications. 
 
@@ -56,3 +57,4 @@ ESLint is a linter tool that helps enforce coding style and catch potential erro
 * https://eslint.org/
 * https://sass-lang.com/
 * https://www.npmjs.com/
+* https://saigontechnology.com/blog/top-software-development-tools-which-one-may-suit-you
