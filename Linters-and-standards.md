@@ -46,7 +46,7 @@ By leveraging ESLint, I can improve my code quality, prevent errors, ensure cons
 
 # How am I using ESLint?
 
-I mainly use ESLint to improve my code quality en ensure it stays consistent. For instance I have a habit of mixing using semicolons and not using semicolons. Wth ESLint I can make sure I stick to one. My current settings for ESLint are as follows:
+I mainly use ESLint to improve my code quality and ensure it stays consistent. For instance I have a habit of mixing using semicolons and not using semicolons. Wth ESLint I can make sure I stick to one. My current settings for ESLint are as follows:
 
 {
     "env": {
