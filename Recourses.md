@@ -1,4 +1,5 @@
 # Which resources did I Use?
+* Github's get started guide: https://docs.github.com/en/get-started
 * The articles in the course [cmda-bt](https://github.com/cmda-bt)
 * freeCodeCamp git/github introduction https://www.freecodecamp.org/news/introduction-to-git-and-github/
 * Handlebars guide https://handlebarsjs.com/guide/#what-is-handlebars
