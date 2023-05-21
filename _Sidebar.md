@@ -14,7 +14,7 @@ Configuration
 * [Building tools](https://github.com/Quinesha/myApp/wiki/Building-tools)
 
 Server-side
-* [Templating Engines](https://github.com/Quinesha/myApp/wiki/Templating-engines)
+* [Templating engines](https://github.com/Quinesha/myApp/wiki/Templating-engines)
 * [Application structure](https://github.com/Quinesha/myApp/wiki/Application-structure)
 * [Database structure](https://github.com/Quinesha/myApp/wiki/Database-structure)
 
