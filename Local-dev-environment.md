@@ -1,6 +1,6 @@
 # What is a local development environment?
 
-A local development environment is a setup of tools, software and other configurations that help to build, run and debug your software before further use. This all happens locally on your own device and can usually be modified by the user to fit their specific want and needs
+A local development environment is a setup of tools, software and other configurations that help to build, run and debug your software before further use. This all happens locally on your own device and can usually be modified to fit your specific want and needs
 
 ## A few key aspects of a local development environment are:
 
