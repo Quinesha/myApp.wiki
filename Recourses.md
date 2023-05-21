@@ -8,7 +8,8 @@
 * Mafia Codes MongoDB tutorial: https://www.youtube.com/watch?v=uKWAvwtfsoc
 * Mafia Codes Env variables tutorial: https://www.youtube.com/watch?v=x-SdEjcRPEw&list=PLdHg5T0SNpN3EoN3PEyCmPR42Ok_44OFT&index=20
 * New Age coder mongoose tutorial: https://www.youtube.com/watch?v=sx2zTNiaBuM
-* My girlfriend Sabrina who has more experience coding than I do.
 
-And last but not least, The one source that pretty much always had the answers I was looking for:
-* ChatGPT (Version GPT-3.5) developed by OpenAI
+And last but not least, The sources that pretty much always had the answers I was looking for:
+* Stackoverflow: https://stackoverflow.com/
+* ChatGPT (Version GPT-3.5) developed by OpenAI: https://chat.openai.com/
+* My girlfriend Sabrina who has more experience with coding than I do.
