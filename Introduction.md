@@ -32,4 +32,4 @@ Feel free to explore the different sections of this wiki to dive deeper into the
 
 If you have any questions or feedback, don't hesitate to reach out. But most of all, have fun! (Or not, I can't tell you what to do)
 
-~[Quinesha]
+~Quinesha
