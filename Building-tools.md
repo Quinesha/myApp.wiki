@@ -23,10 +23,10 @@ To be completely honest, I'm not familiar with most of these building tools, but
 # Which building tools did I use for my project?
 
 ## npm (Node Package Manager): 
-npm is the default package manager for Node.js and JavaScript. It allows you to install, manage, and update dependencies for your project. You can use npm to install various libraries, frameworks, and tools required for my project.
+npm is the default package manager for Node.js and JavaScript. It allows you to install, manage, and update dependencies for your project. You can use npm to install various libraries, frameworks, and tools required for a project.
 
 ## Express.js: 
-Express.js is a popular web application framework for Node.js. It provides a set of features and utilities to build robust and scalable web applications. Express.js simplifies the process of handling HTTP requests, routing, and middleware integration.
+Express.js is a popular web application framework for Node.js. It provides a set of features and utilities to build web applications. Express.js simplifies the process of handling HTTP requests, routing, and middleware integration.
 
 ## MongoDB: 
 MongoDB is a NoSQL database that is commonly used with Node.js applications. It provides a flexible and scalable document-based data model. You can use MongoDB to store and retrieve data for your application.
@@ -35,7 +35,7 @@ MongoDB is a NoSQL database that is commonly used with Node.js applications. It 
 Mongoose is an Object Data Modeling (ODM) library for MongoDB and Node.js. It provides a higher-level abstraction for interacting with MongoDB, making it easier to define schemas, perform validations, and query the database.
 
 ## bcrypt.js: 
-bcrypt.js is a library for hashing passwords securely. It provides functions to hash passwords and compare hashed passwords with user input for authentication purposes. I am using this to secure the passwords of the users op myApp.
+bcrypt.js is a library for hashing passwords securely. It provides functions to hash passwords and compare hashed passwords with user input for authentication purposes. I am using this to secure the passwords of the users on myApp.
 
 ## Express-Handlebars: 
 Express-Handlebars is a template engine for Express.js. It allows you to define and render dynamic HTML templates. With Express-Handlebars, you can separate your HTML markup from your server-side logic and pass data to templates for rendering.
