@@ -1,4 +1,5 @@
 # What is a templating engine?
+![image](https://github.com/Quinesha/myApp/assets/113134070/b0bbc1cf-0119-43f0-93fa-4497f9ccc98d)
 
 A templating engine is a software tool used in web development to generate dynamic content by combining predefined templates with data. It allows developers to separate the presentation logic from the actual content being displayed. Templating engines are useful when creating HTML pages dynamically. Developers create reusable templates that contain static HTML markup with placeholders or variables. These placeholders are replaced with actual data when the template is rendered. The data can come from databases, APIs, or user input. 
 
