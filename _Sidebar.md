@@ -21,9 +21,9 @@ Server-side
 Client-side
 * [Progressive enhancement](https://github.com/Quinesha/myApp/wiki/Progressive-enhancement)
 * [API research](https://github.com/Quinesha/myApp/wiki/API-research)
-* [Client-side component](https://github.com/Quinesha/myApp/wiki/Client--side-component)
+* [Client-side component](https://github.com/Quinesha/myApp/wiki/Client-side-component)
 
 Meta
-* [Feedback]()
-* [Process]()
-* [Recourses]()
+* [Feedback](https://github.com/Quinesha/myApp/wiki/Feedback)
+* [Process](https://github.com/Quinesha/myApp/wiki/Process)
+* [Recourses](https://github.com/Quinesha/myApp/wiki/Recourses)
