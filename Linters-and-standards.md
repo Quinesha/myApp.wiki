@@ -1,6 +1,4 @@
 # What is a linter?
-![image](https://github.com/Quinesha/myApp/assets/113134070/921ddd8d-2fe2-4738-ab4d-67a163acc0cb)
-
 A linter is a software tool that analyzes code to detect and report issues, errors, and stylistic inconsistencies. It helps ensure code quality and finds/fixes common programming mistakes. By using linters you can improve the readability and quality of your code. 
 
 These are some key aspects and benefits of using a linter:
@@ -31,6 +29,7 @@ Some well-known linters include ESLint for JavaScript, Pylint for Python, Stylel
 |Up-to-date|yes|yes|yes|deprecated|yes|
 
 # Which linter am I using?
+![image](https://github.com/Quinesha/myApp/assets/113134070/921ddd8d-2fe2-4738-ab4d-67a163acc0cb)
 
 For my linter I will be using ESLint. Some of the benefits of ESLint incude:
 
