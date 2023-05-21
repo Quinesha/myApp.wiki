@@ -31,7 +31,7 @@ Git utilizes command-line commands. The commands I have encountered so far are a
 
 # Sources
 * [chatGPT](https://chat.openai.com/)
-* [Romy]https://github.com/romyjkk/blok-tech-23/wiki
+* https://github.com/romyjkk/blok-tech-23/wiki
 [Version control](https://en.wikipedia.org/wiki/Version_control)
 * [Git](https://git-scm.com/)
 [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
