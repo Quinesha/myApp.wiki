@@ -1,4 +1,5 @@
 Concept
+* [Introduction](https://github.com/Quinesha/myApp/wiki/Introduction)
 * [Concept and ideas](https://github.com/Quinesha/myApp/wiki/Concept-and-ideas)
 * [Target audience](https://github.com/Quinesha/myApp/wiki/Target-audience)
 * [Job stories](https://github.com/Quinesha/myApp/wiki/Job-stories)
