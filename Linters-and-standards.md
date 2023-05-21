@@ -26,6 +26,21 @@ Some well-known linters include ESLint for JavaScript, Pylint for Python, RuboCo
 |Populaiteit|popular|relatively popular|relatively popular|not popular anymore|not so popular|
 |Up-to-date|yes|yes|yes|deprecated|yes|
 
+# Which linter am I using?
+
+For my linter I will be using ESLint. Some of the benefits of ESLint incude:
+
+* **Code Quality**: ESLint helps maintain high code quality by detecting and highlighting potential errors, bugs, and problematic patterns in JavaScript code. It enforces best practices, coding conventions, and style guidelines, leading to cleaner, more maintainable code.
+
+* **Error Prevention**: ESLint catches errors and common programming mistakes early in the development process. It identifies issues such as undefined variables, unused variables, missing semicolons, incorrect function usage, and more. By detecting these errors before runtime, ESLint helps prevent bugs and improves code reliability.
+
+* **Consistent Code Style**: ESLint enforces coding style guidelines and ensures consistent formatting and code structure across a codebase. It checks for indentation, line spacing, naming conventions, and other style-related aspects. Consistent code style improves code readability, makes collaboration easier, and enhances the overall maintainability of the project.
+
+* **Customizability**: ESLint is highly customizable. It provides a wide range of configurable rules that can be enabled, disabled, or adjusted according to the specific requirements of the project. This flexibility allows developers and teams to define their own coding standards and tailor ESLint to their preferred style and practices.
+
+*  **Community and Ecosystem**: ESLint has a large and active community that continuously maintains and updates the tool. It has a rich ecosystem of plugins and extensions, providing additional rules and integrations for specific frameworks, libraries, or coding practices. The community support and extensive documentation make it easier to adopt and utilize ESLint effectively.
+
+By leveraging ESLint, I can improve my code quality, prevent errors, ensure consistent coding practices, and enhance collaboration within development teams. It promotes better code hygiene, and contributes to the overall efficiency and maintainability of my project.
 
 ## Sources
 * https://eslint.org/blog/2022/08/new-config-system-part-1/
