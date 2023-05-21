@@ -10,7 +10,7 @@ A local development environment is a setup of tools, software and other configur
 
 * Local Server or Runtime Environment: Depending on the type of application you're building, you may need a local server or runtime environment. For web development, this usually involves running a web server and/or a database server.
 
-* Package Managers: Package managers like npm (for JavaScript), pip (for Python), or Composer (for PHP) help you manage and install external libraries and dependencies required by your application.
+* Package Managers: Package managers like npm help you manage and install external libraries and dependencies required by your application.
 
 * Version Control System: It's very useful to have a version control system (such as Git) installed to track changes, collaborate with others, this will prevent the loss of previous versions.
 
