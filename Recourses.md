@@ -14,3 +14,4 @@ And last but not least, The sources that pretty much always had the answers I wa
 * [Stackoverflow](https://stackoverflow.com/)
 * [ChatGPT](https://chat.openai.com/) (Version GPT-3.5) developed by OpenAI
 * My girlfriend Sabrina who has more experience with coding than I do.
+* Fellow classmates
