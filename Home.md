@@ -2,11 +2,11 @@
 
 ![myApp Logo](link)
 
-Are you tired of spending hours scrolling through streaming platforms, trying to find a cartoon show that matches your needs? Look no further! Welcome to myApp, your personalized guide to discovering and enjoying the perfect cartoon shows that cater to your unique tastes.
+Are you tired of spending hours scrolling through streaming platforms? Trying to find a cartoon show that matches your needs? Look no further! Welcome to myApp, your personalized guide to discovering and enjoying the perfect cartoon shows that cater to your unique tastes.
 
 ### Personalized Recommendations, Just for You!
 
-I understand that everyone has their own preferences when it comes to cartoon shows. That's why I've created a short and fun quiz that helps us understand your favorite genres, age group, show length, preferred streaming platform, and whether you like ongoing or completed shows. Based on your responses, our the system will generate a personalized list of cartoons that align perfectly with your preferences.
+I understand that everyone has their own preferences when it comes to cartoon shows. That's why I've created a short and fun quiz that helps us understand your favorite genres, age group, show length, preferred streaming platform, and whether you like ongoing or completed shows. Based on your responses, the app will generate a personalized list of cartoons that align perfectly with your preferences.
 
 ### Explore a World of Animated Entertainment
 
