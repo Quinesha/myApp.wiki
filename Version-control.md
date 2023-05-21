@@ -10,8 +10,7 @@ Version control systems are often used to manage changes in code, websites, soft
 
 # Git/GitHub
 
-![image](https://github.com/Quinesha/project_tech/assets/113134070/277e6683-8185-44a9-a1fc-65517fd6e982)
-Source: https://git-scm.com/downloads/logos
+![image](https://github.com/Quinesha/myApp/assets/113134070/76f89cea-72d6-44c7-81fd-8c5ff65704b3)
 
 The version control system I will be using for this project is Git. [Git](https://git-scm.com/) has the advantage of a thriving community around it. It's easy to find solutions to any issues you encounter while using it. Additionally, it is a well-maintained open-source tool that works well for both large and small projects. GitHub, the platform built around Git, makes it even more user-friendly compared to a command-line interface on its own. The learning curve of Git is faster and easier thanks to its relatively simple yet effective GUI. It is also difficult to make fatal mistakes in Git because it clearly indicates conflicts in your code and provides clear warnings if you attempt an action that may cause problems. Git is simply a good choice for a beginner developer.
 
