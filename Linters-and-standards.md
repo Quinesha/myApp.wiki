@@ -1,5 +1,8 @@
 # What is a linter?
 ![image](https://github.com/Quinesha/myApp/assets/113134070/921ddd8d-2fe2-4738-ab4d-67a163acc0cb)
+![image](https://github.com/Quinesha/myApp/assets/113134070/87649d3e-7916-4f1d-b654-094b038f91e6)
+![image](https://github.com/Quinesha/myApp/assets/113134070/01ffcf85-fb95-4bcd-8c0b-412662530587)
+
 
 A linter is a software tool that analyzes code to detect and report issues, errors, and stylistic inconsistencies. It helps ensure code quality and finds/fixes common programming mistakes. By using linters you can improve the readability and quality of your code. 
 
