@@ -1,5 +1,5 @@
 # Database Structure
-For my database I am using mongoose with  MongoDB database. I have never worked with databases before So it was a bit of a struggle to get the hang of it. But I managed with the help of some of my classmates and a step by step guide on how to create and manage a database. 
+For my database I am using mongoose with a MongoDB database. I have never worked with databases before So it was a bit of a struggle to get the hang of it. But I managed with the help of some of my classmates and a step by step guide on how to create and manage a database. 
 
 ## What data types are you using based on your input fields?
 <img width="286" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/c53755d1-3ea0-4984-8bc7-78ad3623827a">
