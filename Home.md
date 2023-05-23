@@ -1,7 +1,5 @@
 ## Welcome to myApp - Discover Your next Cartoon obsession!
 
-![myApp Logo](link)
-
 Are you tired of spending hours scrolling through streaming platforms? Trying to find a cartoon show that matches your needs? Look no further! Welcome to myApp, your personalized guide to discovering and enjoying the perfect cartoon shows that cater to your unique tastes.
 
 ### Personalized Recommendations, Just for You!
