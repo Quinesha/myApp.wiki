@@ -4,19 +4,19 @@ A local development environment is a setup of tools, software and other configur
 
 ## A few key aspects of a local development environment are:
 
-* Programming Language and Frameworks: You'll need to have the right programming language and needed frameworks installed on your device. These tools make it possible to write code and use libraries specifically catered to the language and framework you're using.
+* Programming Language and Frameworks: You'll need to have the right programming language and needed frameworks installed on your device. These tools make it possible to write code and use libraries for the language and framework you're using.
 
 * Text Editors or Integrated Development Environments (IDEs): A text editor or IDE provides a user-friendly interface for writing and editing code. It often includes features like syntax highlighting, code completion, and debugging.
 
 * Local Server or Runtime Environment: Depending on the type of application you're building, you may need a local server or runtime environment. For web development, this usually involves running a web server and/or a database server.
 
-* Package Managers: Package managers like npm help you manage and install external libraries and dependencies required by your application.
+* Package Managers: Package managers like npm help you manage and install external libraries and dependencies required for your project.
 
-* Version Control System: It's very useful to have a version control system (such as Git) installed to track changes, collaborate with others, this will prevent the loss of previous versions.
+* Version Control System: It's very useful to have a version control system (such as Git) installed to track changes or work with others, this will prevent you from losing previous versions.
 
 * Testing and Debugging Tools: Local development environments often include testing frameworks and debugging tools that allow you to write and run tests to ensure the quality of your code.
 
-* Command-Line Interface (CLI) Tools: Many development tasks involve using commands through the command line interface. This includes things such as starting servers.
+* Command-Line Interface (CLI) Tools: Many development tasks involve using commands through the command line interface. This includes things like starting servers.
 
 By setting up a local development environment, you can work more efficiently on your projects, experiment with code, debug issues, and test functionality. It provides a controlled environment where you can iterate and refine your code.
 
