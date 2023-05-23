@@ -28,6 +28,8 @@ where the username in the database is used to greet the user. Which looks a litt
 # How did I structure my routes?
 I tried keeping my routing somewhat straightforward. Every route has a clear name and it should be easy to see which route goes where. I also included error messages for the user for when they might encounter problems navigating to the page they're trying to reach. I did place my routing inside of my mongoose to make sure creating accounts and logging in goes smoothly.
 
+There are however some if/else's paired with some of the routes. This is mostly to ensure these can only be reaches when the right conditions are met. and cannot be visited otherwise.
+
 ```
 // Routing
 app.get("/", (req, res) => {
