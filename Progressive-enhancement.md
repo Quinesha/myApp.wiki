@@ -5,7 +5,7 @@
 
 # What is Progressive enhancement?
 Progressive enhancement has to do with the functionality of your user interface. And how it behaves when certain components are removed or disabled. I perfect way to visualize this is through this image that kept popping up during classes about progressive enhancement:
-<br>
+
 ![image](https://github.com/Quinesha/myApp/assets/113134070/8a85a9a6-ee92-483a-a156-40539c8816fe)
 
 
