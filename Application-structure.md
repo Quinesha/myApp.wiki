@@ -1,34 +1,34 @@
-Application Structure
-Write about how you structured your server and the client / server flow.
+# How does the client/server flow work in my application?
 
-# How does the client / server flow work in my application?
+My application is relatively easy to use. When the client first opens the application, they have to choose whether or not to log in or continue as a guest. If they already have an account, they can proceed to their personal page, where they can view the shows they have saved during their previous use of myApp. They can also choose to retake the test, which provides them with new options of shows to watch. Alternatively, they can simply scroll through the catalog of cartoons available in myApp's database.
 
-My application is relatively easy to use, When the client first opens the application they have to choose whether or not to log in or to continue as a guest. When they already haven an account they can continue to their personal page of shows they have saved during their previous use of myApp. They can also choose to retake the test that gives them a few new options of shows to watch. Or they can simply scroll through the catalog of cartoons myApp has in it's database. 
+In the case that a client visits myApp for the first time, I want them to be able to navigate through it before committing to signing up. This approach ensures that potential users are not discouraged by being required to sign up immediately. Instead, users can continue as guests and start the cartoon quiz, which helps myApp gather more information about their personal preferences. After completing the quiz, users can choose to save the recommendations, at which point they will be prompted to sign up.
 
-In case this is the first time the client visits myApp I want them to first be able to navigate through it before actually committing to signing up. The make sure potential users don't get scared off by having to sign up right away. Instead users get to continue as a guest and start the cartoon quiz. Which will tell myApp more about the personal preferences of the user. After finishing the quiz the user can choose to save the recommendation. At which point they'll have to sign up.
-
-To sign up for myApp the user will have to fill out a form. After successful completion of this form they will be redirected to their now personalized page of the show's they just saved. 
+To sign up for myApp, users need to fill out a form. Upon successful completion of the form, they will be redirected to their personalized page, displaying the shows they just saved.
 
 # What data gets sent from the client to the server?
 
-There are several types of data which get sent from the client to the server. While logging in this includes the username of the user and their password. While signing up this data includes: their name, age, email address, their password (which will be hashed ofc) and their username
+Several types of data are sent from the client to the server. During the login process, this includes the user's username and password. During the sign-up process, the data includes their name, age, email address, chosen password (which will be hashed for security), and username.
 
-# What do you I with the data on the server? (clean / filter etc.)
-For starters the data received from the clients is stored in a database to keep track of interactions with the server and store account. Since the data is primarily used for creating and storing their personal accounts. This data can also be used to better recommend shows to them based on their personal information.
+# What do I do with the data on the server? (clean/filter, etc.)
 
-The data is also used for creating a more personalized experience by using the user's username to great them at specific point during the use of myApp. For example: 
+The data received from clients is primarily stored in a database to track interactions with the server and manage user accounts. This data can also be used to provide better show recommendations based on users' personal information.
+
+The data is further utilized to create a more personalized experience. For example, the user's username is used to greet them at specific points during their use of myApp. This is achieved through code like:
 
 ```
 <h1>Hello, {{#if username}}{{username}}{{else}}Guest{{/if}}!</h1>
 ```
-where the username in the database is used to greet the user. Which looks a little something like this:
+
+Here, the username stored in the database is used to greet the user. The resulting greeting might look something like this:
 
 <img width="458" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/96f30394-41a0-45b2-b24b-fb76359850a6">
 
 # How did I structure my routes?
-I tried keeping my routing somewhat straightforward. Every route has a clear name and it should be easy to see which route goes where. I also included error messages for the user for when they might encounter problems navigating to the page they're trying to reach. I did place my routing inside of my mongoose to make sure creating accounts and logging in goes smoothly.
 
-There are however some if/else's paired with some of the routes. This is mostly to ensure these can only be reaches when the right conditions are met. and cannot be visited otherwise.
+I aimed to keep my routing straightforward, with clear names that make it easy to understand where each route leads. I also included error messages for users in case they encounter problems navigating to their desired page. Additionally, I organized my routing within the Mongoose framework to ensure smooth account creation and login processes.
+
+There are some conditional statements (if/else) associated with certain routes. These conditions are in place to ensure that these routes can only be accessed when specific requirements are met and cannot be visited otherwise.
 
 ```
 // Routing
