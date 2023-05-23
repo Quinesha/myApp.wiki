@@ -6,11 +6,11 @@ In the case that a client visits myApp for the first time, I want them to be abl
 
 To sign up for myApp, users need to fill out a form. Upon successful completion of the form, they will be redirected to their personalized page, displaying the shows they just saved.
 
-# What data gets sent from the client to the server?
+## What data gets sent from the client to the server?
 
 Several types of data are sent from the client to the server. During the login process, this includes the user's username and password. During the sign-up process, the data includes their name, age, email address, chosen password (which will be hashed for security), and username.
 
-# What do I do with the data on the server? (clean/filter, etc.)
+## What do I do with the data on the server? (clean/filter, etc.)
 
 The data received from clients is primarily stored in a database to track interactions with the server and manage user accounts. This data can also be used to provide better show recommendations based on users' personal information.
 
@@ -24,7 +24,7 @@ Here, the username stored in the database is used to greet the user. The resulti
 
 <img width="458" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/96f30394-41a0-45b2-b24b-fb76359850a6">
 
-# How did I structure my routes?
+## How did I structure my routes?
 
 I aimed to keep my routing straightforward, with clear names that make it easy to understand where each route leads. I also included error messages for users in case they encounter problems navigating to their desired page. Additionally, I organized my routing within the Mongoose framework to ensure smooth account creation and login processes.
 
