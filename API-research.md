@@ -24,3 +24,8 @@ const apiKey = "144e7356ac0d3a69d8ea8bfa8b56c9f8"
 const baseUrl = "https://api.themoviedb.org/3/tv/"
 ```
 After this you can fetch specific data from the API and display it on your webpage. In my case I specifically fetch the showID, title and overview. So the user can easily find the show but also get a bit of information about it to see if it would be something that they might enjoy.
+
+## Sources
+* https://www.omdbapi.com/
+* https://developer.themoviedb.org/reference/intro/getting-started
+* https://chat.openai.com/
