@@ -5,7 +5,9 @@
 
 # What is Progressive enhancement?
 Progressive enhancement has to do with the functionality of your user interface. And how it behaves when certain components are removed or disabled. I perfect way to visualize this is through this image that kept popping up during classes about progressive enhancement:
-<br>![image](https://github.com/Quinesha/myApp/assets/113134070/12b58cb2-321a-4c0e-9215-f4fd37c07ee7)
+<br>
+![image](https://github.com/Quinesha/myApp/assets/113134070/8a85a9a6-ee92-483a-a156-40539c8816fe)
+
 
 a good example of well performed progressive enhancement would be the second row. Every stage of enhancement is functional on it's own. The first row now so much. if that was how you would handle progressive enhancement, the user basically wouldn't have a functioning product untill you've added them all. And it would break as soon as a part is missing.
 
