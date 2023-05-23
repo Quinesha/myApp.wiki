@@ -17,7 +17,7 @@ Also, Handlebars offers better template reusability. It supports partials, allow
 
 Overall, Handlebars' simplicity, strong community support, template reusability, and helper system make it a more fitting choice for me over EJS.
 
-# Sources
+## Sources
 * https://stackshare.io/stackups/ejs-vs-handlebars
 * https://chat.openai.com/
 * https://handlebarsjs.com/guide/#what-is-handlebars
