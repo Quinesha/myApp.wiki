@@ -6,7 +6,7 @@ I wanted to start with filtering the cartoons. But because the design/develop pr
 <img width="436" alt="image" src="https://github.com/Quinesha/project_tech/assets/113134070/59209daf-d396-466f-9e2a-a779f382adaf">
 
 ## Style
-For my style I wanted to go with a more cartoony looks and feel with a colour palette mainly consisting of purple tones. I choose this because it matches the theme of my application perfectly and creates a more friendly aesthetic. This is typically enjoyed by people in my target audience. And looks a little something like this:
+For my style I wanted to go with a more cartoony look and feel with a colour palette mainly consisting of purple tones. I chose this because it matches the theme of my application perfectly and creates a more friendly aesthetic. Purple is one of my favorite colors, so that definitely plays a big role in the choice too. But this type of design is also typically enjoyed by people in my target audience. And looks a little something like this:
 
 <img width="913" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/b9e21809-82f2-4f6e-a3a3-704a503e2fb4">
 
