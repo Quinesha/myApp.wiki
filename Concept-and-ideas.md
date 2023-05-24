@@ -28,9 +28,11 @@ On this page the user is asked to enter their email address and password. But no
 
 ### Disney+
 The login screen for Disney+ Is somewhat similar to that of Netflix. The page is also mainly focused on signing up rather than logging in. with the login somewhat visually disappearing into the background. Which again is very logical for an app most people don't really log out of. One thing I did find noteworthy is that Disney let's the user know up front what their streaming service costs. Whereas Netflix only shows this after all your information has already been gathered.
+
 ![Afbeelding van WhatsApp op 2023-05-24 om 16 11 16](https://github.com/Quinesha/myApp/assets/113134070/eb9cf331-6add-4e01-aafe-5b2982cffe87)
 
-When I actually do try to log in I noticed that Disney has split it's login into 2 seperate parts. One where you enter your email address and 1 where you enter you password. Each show error messages when the input isn't valid just like Netflix. Unlike Netflix, Disney let's the user know the password is case sensitive (I would assume most people know that though). But Disney seems to prefer an one action per screen kind of design. They do however still offer the option to sign up on the page. Just like Netflix does.
+When I actually do try to log in I noticed that Disney has split it's login into 2 separate parts. One where you enter your email address and 1 where you enter you password. Each show error messages when the input isn't valid just like Netflix. Unlike Netflix, Disney let's the user know the password is case sensitive (I would assume most people know that though). But Disney seems to prefer an one action per screen kind of design. They do however still offer the option to sign up on the page. Just like Netflix does.
+
 ![Afbeelding van WhatsApp op 2023-05-24 om 16 11 17](https://github.com/Quinesha/myApp/assets/113134070/6e96348f-71ea-41b8-bf45-c71c56d1709a)
 ![Afbeelding van WhatsApp op 2023-05-24 om 16 11 17](https://github.com/Quinesha/myApp/assets/113134070/73018a89-4423-44b7-b649-bb4f76b34fd2)
 
