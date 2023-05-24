@@ -19,11 +19,15 @@ For the creation Of my App I looked at several apps that showcase animated shows
 ### Netflix
 With Netflix I ran into the problem of not being able to take screenshots of my phone screen. So to fix this I used the browser version of Netflix.
 When you first open Netflix you are presented with a sign up screen. With a relatively small but red button to navigate to a login screen.
+
 ![Afbeelding van WhatsApp op 2023-05-24 om 15 54 21](https://github.com/Quinesha/myApp/assets/113134070/4a274373-19f9-4c9c-953c-0d5e5d4ec419)
+
 This makes sense, considering most people returning to Netflix will have already logged in before. and with Netflix you typically don't get logged out until you actively choose to. The page's intentions and functions are very clear and I doubt anyone would have issues with using it.
 
 After clicking the sing in button I'm redirected to the sign in page which looks as follows:
+
 ![Afbeelding van WhatsApp op 2023-05-24 om 15 55 01](https://github.com/Quinesha/myApp/assets/113134070/d77114be-eb24-4ffa-9365-f426751f6fd9)
+
 On this page the user is asked to enter their email address and password. But note that when I deviate from what is expected, an orange error message appears. This message goes away when the right requirements for those fields are met. The page also gives you the option to register. Which I imagine might be for people who ended up there by mistake. 
 
 ### Disney+
