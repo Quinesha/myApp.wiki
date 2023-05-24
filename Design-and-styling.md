@@ -10,5 +10,5 @@ For my style I wanted to go with a more cartoony looks and feel with a colour pa
 
 <img width="913" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/b9e21809-82f2-4f6e-a3a3-704a503e2fb4">
 
-This specific style is inspired by the show "The Owl House" by Dana Terrace, Which is currently one of my all time favorite shows.
+This specific style is inspired by the show "The Owl House" created by Dana Terrace, Which is currently one of my all time favorite shows.
 
