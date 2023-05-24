@@ -32,8 +32,7 @@ On this page, the user is asked to enter their email address and password. But n
 
 ### Disney+
 The login screen for Disney+ is somewhat similar to that of Netflix. The page is
-
- also mainly focused on signing up rather than logging in, with the login somewhat visually disappearing into the background. Which again is very logical for an app most people don't really log out of. One thing I did find noteworthy is that Disney lets the user know upfront what their streaming service costs, whereas Netflix only shows this after all your information has already been gathered.
+also mainly focused on signing up rather than logging in, with the login somewhat visually disappearing into the background. Which again is very logical for an app most people don't really log out of. One thing I did find noteworthy is that Disney lets the user know upfront what their streaming service costs, whereas Netflix only shows this after all your information has already been gathered.
 
 ![Image](https://github.com/Quinesha/myApp/assets/113134070/eb9cf331-6add-4e01-aafe-5b2982cffe87)
 
