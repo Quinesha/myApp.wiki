@@ -1,8 +1,3 @@
- Then document the research you did on your progressive enhancement feature.
-
-* What examples did you find?
-* Did you make any sketches of your progressive enhancement idea?
-
 # What is Progressive enhancement?
 Progressive enhancement has to do with the functionality of your user interface. And how it behaves when certain components are removed or disabled. I perfect way to visualize this is through this image that kept popping up during classes about progressive enhancement (now it's my turn to show it 😂 ):
 
