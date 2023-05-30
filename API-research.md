@@ -20,7 +20,7 @@ Which is Why my current web API is: The Movie Database API (from which I exclusi
 ## How does TMDB API work?
 For this API you need an Authentication key that is paired with your personal IMDB account. in your account you can request this key. And you can apply it as follows:
 ```
-const apiKey = "144e7356ac0d3a69d8ea8bfa8b56c9f8"
+const apiKey = "your-API-key"
 const baseUrl = "https://api.themoviedb.org/3/tv/"
 ```
 After this you can fetch specific data from the API and display it on your webpage. In my case I specifically fetch the showID, title and overview. So the user can easily find the show but also get a bit of information about it to see if it would be something that they might enjoy.
