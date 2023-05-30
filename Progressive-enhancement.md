@@ -16,8 +16,12 @@ In order to do progressive enhancement well in coding terms. you'd have to creat
 ## How did I apply progressive enhancement to my feature?
 My feature makes use of several forms with input fields. and to add progressive enhancement to these features I have made sure that the form stays usable while css and javaScript are both disabled. The form might not look as good without them. But hey, you can't be picky when your browser doesn't even work properly. The HTML contains required fields so the user does get some directions on what is expected of them.
 
-Then to add enhancement using CSS I've styled the forms to create a more pleasant experience for the user and I have also added a different coloured border depending on whether or not the user has actually filled out the required information. (I STILL NEED TO ADD THIS)
+Then to add enhancement using CSS I've styled the forms to create a more pleasant experience for the user and I have also added a different coloured border depending on whether or not the user has actually filled out the required information.
 
 And for the final enhancement I have added red error messages displaying what went wrong during the process of filling the forms.
 
 ## Sources
+- https://stackoverflow.com/questions/16952526/detect-if-an-input-has-text-in-it-using-css-on-a-page-i-am-visiting-and-do-no
+- https://chat.openai.com/
+- Sabrina
+- Classmates
