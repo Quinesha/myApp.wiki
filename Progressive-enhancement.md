@@ -47,6 +47,8 @@ I wouldn't exactly call this site usable without CSS.
 
 - When JavaScript is disabled:
 
+<img width="960" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/5f864045-eea3-41f1-91a9-97f352f44ede">
+
 <img width="960" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/04dcc804-fdd3-4ddb-98f1-83bccc0d0304">
 
 Everything seems normal. The login still works (unlike bol.com), and the error messages seem to work fine as well.
