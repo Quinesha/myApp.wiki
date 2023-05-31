@@ -78,7 +78,7 @@ The required attribute I use in my HTML should be supported by most modern webbr
 However, it might not work in older versions of these browsers or other browsers.
 
 ### localStorage API
-<img width="522" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/570585a9-f5b9-495c-816e-e4d383935d88">
+<img width="503" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/76039f91-8be9-4fe2-83a0-18f62aeee34a">
 
 ### fetch
 <img width="507" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/a314caec-3c9a-4943-952c-057ae50460f2">
