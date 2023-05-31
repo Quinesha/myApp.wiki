@@ -21,7 +21,6 @@ The code behind this looks as follows and is used for every input field in both 
     <label for="username">Username:</label>
     <input type="text" id="username" name="username" required>
 </div>
-
 ```
 This code makes sure the user can only submit the form if all the requirements of that field have been met. 
 
@@ -45,22 +44,44 @@ input:required:placeholder-shown {
 ```
 With this code I added the border to the field. This border turns green when the user has met the requirements of the input field. With this the user can see whether of not they are ready to submit the form. With CSS the login page looks like this:
 
+<img width="958" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/8df5eb13-abf0-4b93-8b28-e81d6985bebf">
 
+Obviously I also added the styling for the form and the hover animations. This creates a more pleasant and user friendly GUI. Lastly I added a background image and colored error possible messages which I made red to make them stand out more and create a sense of urgency in the user. 
 
-I obviously also added the styling for the form and the hover animations. I also added a background image and colored error messages red to make them stand out more
+## JavaScript 
+And finally, Like I mentioned before I have created error messages with JavaScript. These give the user more specific information about what exactly went wrong in the case of an unsuccessful login or sign up form. I visualized this as follows:
 
-My feature makes use of several forms with input fields. and to add progressive enhancement to these features I have made sure that the form stays usable while CSS and JavaScript are both disabled. The form might not look as good without them. But hey, you can't be picky when your browser doesn't even work properly. The HTML contains required fields so the user does get some directions on what is expected of them.
+<img width="960" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/adcf15f9-dfda-4e0d-9279-36746589aea9">
 
-Then to add enhancement using CSS I've styled the forms to create a more pleasant experience for the user and I have also added a different coloured border depending on whether or not the user has actually filled out the required information.
+I created these with the following code:
+In the handlebars of the pages that hold the login and signup code I added these conditional statements
+```
+<form id="signupForm" action="/signup" method="POST">
+    {{#if error}}
+        <p class="error-message">{{error}}</p>
+    {{/if}} 
+``` 
+These statements are only used if the server-side of my code signifies that there was an error after trying to finish a certain action. In very simple terms it say: if there is an error, display a paragraph with the error message associated with that specific error.
 
-And for the final enhancement I have added red error messages displaying what went wrong during the process of filling the forms.
+This is the code behind these statements in my server.js:
+```
+.catch((error) => {
+    console.error("Error creating user:", error)
+    if (error.code === 11000) {
+    // Duplicate key error
+        req.session.error = "Email already in use"
+    } else {
+	req.session.error = "Failed to create user"
+    }
+    res.render("signUp", { error: req.session.error }) // Render the signup page with the error message
+})
+```
+This code generates an error message if the email the user is trying to sign up with is already used within the database which has the error code 11000. Or if there is another error with an unspecified error code it will send an error message with the message "failed to create user". Either way this error will be sent to the client-side and displayed through the if statement in the handlebars.
 
 ## my ES6 features
-
-## CSS enhancements
-
-## JavaScript fallback
 
 ## Browser support
 
 ## Sources
+- https://stackoverflow.com/
+- https://chat.openai.com/
