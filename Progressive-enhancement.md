@@ -53,12 +53,12 @@ Everything seems normal. The login still works (unlike bol.com), and the error m
 
 - When CSS is disabled:
 
+<img width="960" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/9df3fc11-8a20-46f9-b775-52d0ee9d4ad5">
 
+Coolblue's login is actually srurpisingly usable even without the CSS which I found surprising considering Bol.com was such a mess. However, signing up still doesn't seem to be possible without CSS.
 
-### Youtube login/sign up
-- When everything functions like normal:
-- When JavaScript is disabled:
-- When CSS is disabled:
+## Thoughts on these sites
+Overall I'd say these sites don't do too bad in terms of progressive enhancement, but also not too great. The sites remain mostly functional when JavaScript is removed. Especially Coolblue. But Coolblue takes the win here. This is because it stays more usable overall, even without CSS and JavaScript whereas Bol has some drawbacks that makes it basically unusable. Same goes for when CSS is removed. There don't seem to be very obvious fallbacks in place for either of these sites. 
 
 ## How did I apply progressive enhancement to my feature?
 My feature makes use of several forms with input fields. and to add progressive enhancement to these features I have made sure that the form stays usable while css and javaScript are both disabled. The form might not look as good without them. But hey, you can't be picky when your browser doesn't even work properly. The HTML contains required fields so the user does get some directions on what is expected of them.
@@ -70,5 +70,7 @@ And for the final enhancement I have added red error messages displaying what we
 ## Sources
 - https://stackoverflow.com/questions/16952526/detect-if-an-input-has-text-in-it-using-css-on-a-page-i-am-visiting-and-do-no
 - https://chat.openai.com/
+- https://www.bol.com/nl/account/login.html?redirectUrl=/nl/rnwy/account/overzicht
+- https://www.coolblue.nl/inloggen
 - Sabrina
 - Classmates
