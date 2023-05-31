@@ -73,9 +73,19 @@ This is the code behind these statements in my server.js:
 This code generates an error message if the email the user is trying to sign up with is already used within the database which has the error code 11000. Or if there is another error with an unspecified error code it will send an error message with the message "failed to create user". Either way this error will be sent to the client-side and displayed through the if statement in the handlebars.
 
 ## Browser support
-My feature should be supported by most modern webbrowsers. Including: Chrome, Firefox and Brave.
+### HTML attribute: required
+The required attribute I use in my HTML should be supported by most modern webbrowsers. Including: Chrome, Firefox and Brave.
 However, it might not work in older versions of these browsers or other browsers.
 
+### localStorage API
+<img width="522" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/570585a9-f5b9-495c-816e-e4d383935d88">
+
+### fetch
+<img width="507" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/a314caec-3c9a-4943-952c-057ae50460f2">
+
 ## Sources
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/required
+- https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+- https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 - https://stackoverflow.com/
 - https://chat.openai.com/
