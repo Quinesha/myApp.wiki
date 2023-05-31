@@ -45,6 +45,7 @@ input:required:placeholder-shown {
 With this code I added the border to the field. This border turns green when the user has met the requirements of the input field. With this the user can see whether of not they are ready to submit the form. With CSS the login page looks like this:
 
 <img width="958" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/8df5eb13-abf0-4b93-8b28-e81d6985bebf">
+<img width="960" alt="image" src="https://github.com/Quinesha/myApp/assets/113134070/88ce847f-6271-45e0-90fe-4dc011fe2951">
 
 Obviously I also added the styling for the form and the hover animations. This creates a more pleasant and user friendly GUI. Lastly I added a background image and colored error possible messages which I made red to make them stand out more and create a sense of urgency in the user. 
 
