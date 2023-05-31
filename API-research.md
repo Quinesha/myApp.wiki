@@ -26,7 +26,7 @@ const baseUrl = "https://api.themoviedb.org/3/tv/"
 After this you can fetch specific data from the API and display it on your webpage. In my case I specifically fetch the showID, title and overview. So the user can easily find the show but also get a bit of information about it to see if it would be something that they might enjoy.
 
 ## Deliberately chosen web API
-For my extra web API (by which I mean a web API that I didn't use out of necessity. Like fetch or req, res.) I chose the [Web storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) I chose this one specifically because during development of myApp I ran into the annoyance of having to re-enter all the information in the signup form in case of an error. Because of this I could imagine a potential user running into this problem as well. That's why I decided on this API. 
+For my extra web API (by which I mean a web API that I didn't use out of necessity. Like fetch or req, res.) I specifically chose the [Web storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) I chose this one specifically because during development of myApp I ran into the annoyance of having to re-enter all the information in the signup form in case of an error. Because of this I could imagine a potential user running into this problem as well. That's why I decided on this API. 
 
 This API works by temporarily storing data from the user in their local storage. So when an error occurs the data can be retrieved and used. This saves the user from having to fill the form out all over again.
 
