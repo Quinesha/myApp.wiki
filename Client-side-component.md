@@ -1,11 +1,4 @@
 # Client-side Component
-Explain how your client-side progressive enhancement works.
-
-* What client-side JavaScript are you using? Explain your code.
-* What features of ES6 are you using?
-* What did you enhance with CSS?
-* What is the fallback when JavaScript is not being used?
-* How is browser support? Does the feature work in all browsers?
 
 # My component
 The component I chose to work out the progressive enhancement for is the login and signup forms. The user can use these for you guessed it! Singing up or logging in. The idea was that it should stay usable no matter what and that every layer actually adds something to the experience of the user. Which I did in the following ways: 
@@ -79,9 +72,9 @@ This is the code behind these statements in my server.js:
 ```
 This code generates an error message if the email the user is trying to sign up with is already used within the database which has the error code 11000. Or if there is another error with an unspecified error code it will send an error message with the message "failed to create user". Either way this error will be sent to the client-side and displayed through the if statement in the handlebars.
 
-## my ES6 features
-
 ## Browser support
+My feature should be supported by most modern webbrowsers like, Chrome, Firefox and Brave.
+However, it might not work in older versions of these browsers or other browsers.
 
 ## Sources
 - https://stackoverflow.com/
