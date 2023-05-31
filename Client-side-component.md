@@ -6,3 +6,15 @@ Explain how your client-side progressive enhancement works.
 * What did you enhance with CSS?
 * What is the fallback when JavaScript is not being used?
 * How is browser support? Does the feature work in all browsers?
+
+# My component
+
+## my ES6 features
+
+## CSS enhancements
+
+## JavaScript fallback
+
+## Browser support
+
+## Sources
