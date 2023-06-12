@@ -9,6 +9,7 @@
 * Mafia Codes: [MongoDB tutorial](https://www.youtube.com/watch?v=uKWAvwtfsoc)
 * Mafia Codes: [Env variables tutorial](https://www.youtube.com/watch?v=x-SdEjcRPEw&list=PLdHg5T0SNpN3EoN3PEyCmPR42Ok_44OFT&index=20)
 * New Age coder: [mongoose tutorial](https://www.youtube.com/watch?v=sx2zTNiaBuM)
+* auto prefixer: [auto prefixer](https://autoprefixer.github.io/)
 
 And last but not least, The sources that pretty much always had the answers I was looking for:
 * [Stackoverflow](https://stackoverflow.com/)
