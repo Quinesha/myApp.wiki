@@ -24,7 +24,7 @@ Client-side
 * [Client-side component](https://github.com/Quinesha/myApp/wiki/Client-side-component)
 * [Coding standards](https://github.com/Quinesha/myApp/wiki/Coding-standards)
 * [ES5 vs ES6](https://github.com/Quinesha/myApp/wiki/ES5-vs-ES6)
-* [Browser support explained](https://github.com/Quinesha/myApp/wiki/Browser-compatibility)
+* [Browser compatibility explained](https://github.com/Quinesha/myApp/wiki/Browser-compatibility)
 
 Meta
 * [Feedback](https://github.com/Quinesha/myApp/wiki/Feedback)
