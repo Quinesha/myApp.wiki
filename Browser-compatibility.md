@@ -10,3 +10,10 @@ When it comes to CSS3, the latest version of CSS, most of its features are well-
 To ensure cross-browser compatibility for your CSS styles, it's recommended to verify the compatibility of specific CSS properties or features. Websites such as caniuse.com provide comprehensive information about browser support for specific CSS properties, helping you to make informed decisions during the design and implementation process. There are also websites specifically dedicated to prefixing your CSS such as autoprefixer.github.io which will make your CSS compatible with a wide range of browser with ease. I also used this site during my project.
 
 It's important to keep in mind that browser support for CSS continually evolves. As browsers release new versions and updates, their CSS support improves accordingly. Staying up-to-date with the latest browser versions and their respective CSS support is needed to ensure optimal compatibility for your website or web application.
+
+## Sources
+- https://autoprefixer.github.io/
+- https://caniuse.com/
+- https://www.w3schools.com/cssref/css3_browsersupport.php
+
+- https://chat.openai.com/
