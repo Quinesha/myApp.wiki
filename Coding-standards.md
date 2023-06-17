@@ -19,7 +19,7 @@ There are several helpful tools which can be used to make sure coding standards 
 - ESLint, which can be used to set and maintain rules for JavaScript.
 - HTMLLint, Which as the name implies does this for HTML.
 
-There are many other tools that can be used for these purposes, they can be especially helpful with writing clean and consistent code without having to put in much effort to go back and correct things when you inevitably use semicolons on and off. (yes I'm speaking from experience)
+There are many other tools that can be used for these purposes, they can be especially helpful with writing clean and consistent code without having to put in much effort to go back and correct things when you inevitably use semicolons on and off. (Yes I'm speaking from experience).
 
 ## Sources
 - https://github.com/JuanCrg90/Clean-Code-Notes
